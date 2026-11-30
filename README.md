@@ -33,7 +33,7 @@ The test events use **different wording** from the work orders (a separate phras
 | --- | --- | --- | --- |
 | Standard | 59% / 69% | 81% / 96% | 100% / 100% |
 | Stress (weak signals, 40% of alarms) | 70% / 76% | – | 100% / 100% |
-| Gaps (half the events have no sensor change) | 61% / 73% | – | 88% / 100% |
+| Gaps (half the events have no sensor change) | 61% / 72% | – | 88% / 100% |
 
 Other results:
 - **Problem-statement target** (true cause in the top 3 for at least 60% of cases): met on all sets.
