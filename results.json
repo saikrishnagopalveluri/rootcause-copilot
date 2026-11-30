@@ -1,0 +1,75 @@
+{
+  "text_only": {
+    "n": 80,
+    "top1": 0.588,
+    "top3": 0.688,
+    "cited": 0.8,
+    "low_evidence": 16,
+    "ms_per_event": 1.5
+  },
+  "text_alarms": {
+    "n": 80,
+    "top1": 0.812,
+    "top3": 0.963,
+    "cited": 1.0,
+    "low_evidence": 0,
+    "ms_per_event": 2.3
+  },
+  "full": {
+    "n": 80,
+    "top1": 1.0,
+    "top3": 1.0,
+    "cited": 1.0,
+    "low_evidence": 0,
+    "ms_per_event": 4.2
+  },
+  "stress_text_only": {
+    "n": 80,
+    "top1": 0.7,
+    "top3": 0.762,
+    "cited": 0.812,
+    "low_evidence": 15,
+    "ms_per_event": 1.5
+  },
+  "stress_full": {
+    "n": 80,
+    "top1": 1.0,
+    "top3": 1.0,
+    "cited": 1.0,
+    "low_evidence": 0,
+    "ms_per_event": 2.8
+  },
+  "stress_2nd_half_no_feedback": {
+    "n": 40,
+    "top1": 1.0,
+    "top3": 1.0,
+    "cited": 1.0,
+    "low_evidence": 0,
+    "ms_per_event": 5.4
+  },
+  "stress_2nd_half_with_feedback": {
+    "n": 40,
+    "top1": 1.0,
+    "top3": 1.0,
+    "cited": 1.0,
+    "low_evidence": 0,
+    "ms_per_event": 3.2
+  },
+  "gaps_text_only": {
+    "n": 80,
+    "top1": 0.613,
+    "top3": 0.725,
+    "cited": 0.812,
+    "low_evidence": 15,
+    "ms_per_event": 2.4
+  },
+  "gaps_full": {
+    "n": 80,
+    "top1": 0.875,
+    "top3": 1.0,
+    "cited": 1.0,
+    "low_evidence": 0,
+    "ms_per_event": 9.3
+  },
+  "corpus_size": 500
+}
